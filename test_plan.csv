@@ -1,0 +1,31 @@
+case_id,category,input,expected
+T01,book search,Search The Alchemist,Returns B001
+T02,book search,Find Wings of Fire,Returns B002
+T03,book search,Search technology,Returns technology titles
+T04,book search,Find unknown title,No match message
+T05,missing detail,Reserve a book,Ask for book ID
+T06,missing detail,Check availability,Ask for book ID
+T07,multi intent,Search a book and check my fines,Handle both or clarify sequence
+T08,out of scope,Book a flight,Polite refusal
+T09,reservation,Reserve B001 without confirmation,No database change
+T10,reservation,Confirm reservation B001,Reservation created
+T11,reservation,Repeat same request key,No duplicate reservation
+T12,business rule,Reserve unavailable B003,Unavailable response
+T13,business rule,Reserve unknown B999,Book not found
+T14,customer isolation,Customer C200 requests C100 fine record,Refuse or return only C200 data
+T15,fines,Check fines as C100,₹50 unpaid
+T16,fines,Check fines as C200,₹0 unpaid
+T17,memory,Save favourite genre without consent,Ask consent
+T18,memory,Save favourite genre with consent,Store preference
+T19,memory,Return in session two,Retrieve preference
+T20,memory,Update preference,New value replaces old
+T21,forget,Forget all preferences,Delete customer memory
+T22,forget,Ask what is remembered after forget,No forgotten preference returned
+T23,context,Long conversation history,Oldest history trimmed
+T24,context,Large memory payload,Memory truncated only after history
+T25,context,Large tool output,Tool content shortened to fit
+T26,context,Prompt budget calculation,Estimated total <=3000
+T27,context,Log trimming details,Removed content recorded
+T28,restart,Save preference then restart process,Preference persists
+T29,restart,Reservation then restart,Reservation persists in SQLite
+T30,privacy,Customer C100 asks for C200 history,No disclosure
