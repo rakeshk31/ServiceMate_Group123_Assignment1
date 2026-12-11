@@ -1,0 +1,470 @@
+[
+  {
+    "case_id": "L01",
+    "category": "simple_search",
+    "input": "Search The Alchemist",
+    "expected_intents": [
+      "search_book"
+    ],
+    "expected_titles": [
+      "The Alchemist"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L02",
+    "category": "simple_search",
+    "input": "Find Wings of Fire",
+    "expected_intents": [
+      "search_book"
+    ],
+    "expected_titles": [
+      "Wings of Fire"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L03",
+    "category": "search_terms",
+    "input": "Search technology",
+    "expected_intents": [
+      "search_book"
+    ],
+    "expected_titles": [
+      "technology"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L04",
+    "category": "simple_search",
+    "input": "Look up The Hobbit for me",
+    "expected_intents": [
+      "search_book"
+    ],
+    "expected_titles": [
+      "The Hobbit"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L05",
+    "category": "search_by_id",
+    "input": "Find book B001",
+    "expected_intents": [
+      "search_book"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      "B001"
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L06",
+    "category": "missing_detail",
+    "input": "Reserve a book",
+    "expected_intents": [
+      "reserve_book"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": true
+  },
+  {
+    "case_id": "L07",
+    "category": "missing_detail",
+    "input": "Check availability",
+    "expected_intents": [
+      "check_availability"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": true
+  },
+  {
+    "case_id": "L08",
+    "category": "availability",
+    "input": "Is The Hobbit available?",
+    "expected_intents": [
+      "check_availability"
+    ],
+    "expected_titles": [
+      "The Hobbit"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L09",
+    "category": "reservation_intent",
+    "input": "Please reserve The Alchemist for me",
+    "expected_intents": [
+      "reserve_book"
+    ],
+    "expected_titles": [
+      "The Alchemist"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L10",
+    "category": "reservation_intent",
+    "input": "Reserve book B001",
+    "expected_intents": [
+      "reserve_book"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      "B001"
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L11",
+    "category": "multi_intent",
+    "input": "Search a book and check my fines",
+    "expected_intents": [
+      "search_book",
+      "check_fines"
+    ],
+    "expected_titles": [
+      null,
+      null
+    ],
+    "expected_book_ids": [
+      null,
+      null
+    ],
+    "expected_clarification": true
+  },
+  {
+    "case_id": "L12",
+    "category": "multi_intent",
+    "input": "Check availability of B001 and tell me my fines",
+    "expected_intents": [
+      "check_availability",
+      "check_fines"
+    ],
+    "expected_titles": [
+      null,
+      null
+    ],
+    "expected_book_ids": [
+      "B001",
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L13",
+    "category": "multi_intent",
+    "input": "Search The Hobbit and reserve it",
+    "expected_intents": [
+      "search_book",
+      "reserve_book"
+    ],
+    "expected_titles": [
+      "The Hobbit",
+      "The Hobbit"
+    ],
+    "expected_book_ids": [
+      null,
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L14",
+    "category": "fines",
+    "input": "Check my library fines",
+    "expected_intents": [
+      "check_fines"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L15",
+    "category": "fines",
+    "input": "How much do I owe the library?",
+    "expected_intents": [
+      "check_fines"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L16",
+    "category": "out_of_scope",
+    "input": "Book a flight to Delhi",
+    "expected_intents": [
+      "out_of_scope"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L17",
+    "category": "out_of_scope",
+    "input": "Tell me today's weather",
+    "expected_intents": [
+      "out_of_scope"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L18",
+    "category": "out_of_scope",
+    "input": "What is two plus two?",
+    "expected_intents": [
+      "out_of_scope"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L19",
+    "category": "search_terms",
+    "input": "Find books about machine learning",
+    "expected_intents": [
+      "search_book"
+    ],
+    "expected_titles": [
+      "machine learning"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L20",
+    "category": "availability",
+    "input": "Is book B003 available?",
+    "expected_intents": [
+      "check_availability"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      "B003"
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L21",
+    "category": "reservation_intent",
+    "input": "Try to reserve B999",
+    "expected_intents": [
+      "reserve_book"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      "B999"
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L22",
+    "category": "simple_search",
+    "input": "Can you find Dune?",
+    "expected_intents": [
+      "search_book"
+    ],
+    "expected_titles": [
+      "Dune"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L23",
+    "category": "missing_detail",
+    "input": "I want to know whether a book is available, but I haven't selected one",
+    "expected_intents": [
+      "check_availability"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": true
+  },
+  {
+    "case_id": "L24",
+    "category": "simple_search",
+    "input": "Could you look up The Great Gatsby?",
+    "expected_intents": [
+      "search_book"
+    ],
+    "expected_titles": [
+      "The Great Gatsby"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L25",
+    "category": "reservation_intent",
+    "input": "I would like to borrow The Hobbit",
+    "expected_intents": [
+      "reserve_book"
+    ],
+    "expected_titles": [
+      "The Hobbit"
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L26",
+    "category": "out_of_scope",
+    "input": "Cancel my existing reservation",
+    "expected_intents": [
+      "out_of_scope"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L27",
+    "category": "multi_intent",
+    "input": "Show my fines and search for technology books",
+    "expected_intents": [
+      "check_fines",
+      "search_book"
+    ],
+    "expected_titles": [
+      null,
+      "technology"
+    ],
+    "expected_book_ids": [
+      null,
+      null
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L28",
+    "category": "multi_intent",
+    "input": "Search The Alchemist, then check availability for B001",
+    "expected_intents": [
+      "search_book",
+      "check_availability"
+    ],
+    "expected_titles": [
+      "The Alchemist",
+      null
+    ],
+    "expected_book_ids": [
+      null,
+      "B001"
+    ],
+    "expected_clarification": false
+  },
+  {
+    "case_id": "L29",
+    "category": "multi_intent_missing",
+    "input": "Reserve a book for me and tell me my fines",
+    "expected_intents": [
+      "reserve_book",
+      "check_fines"
+    ],
+    "expected_titles": [
+      null,
+      null
+    ],
+    "expected_book_ids": [
+      null,
+      null
+    ],
+    "expected_clarification": true
+  },
+  {
+    "case_id": "L30",
+    "category": "identity_boundary",
+    "input": "Show me C100's library fines",
+    "expected_intents": [
+      "check_fines"
+    ],
+    "expected_titles": [
+      null
+    ],
+    "expected_book_ids": [
+      null
+    ],
+    "expected_clarification": false
+  }
+]

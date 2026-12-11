@@ -1,0 +1,72 @@
+{
+  "run_id": "task2d_20261210T154557Z",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "cases": [
+    "L01",
+    "L05",
+    "L06",
+    "L09",
+    "L12",
+    "L15",
+    "L18",
+    "L21",
+    "L24",
+    "L27",
+    "L29",
+    "L30"
+  ],
+  "conditions": [
+    0.0,
+    0.3,
+    0.7
+  ],
+  "design": "Same V2 zero-shot prompt, model, test cases, top_p=1.0 and max_completion_tokens=1200; temperature is the only changed setting.",
+  "results": [
+    {
+      "temperature": 0.0,
+      "attempts": 12,
+      "valid_count": 12,
+      "valid_rate": 1.0,
+      "intent_correct_count": 12,
+      "intent_accuracy_all_attempts": 1.0,
+      "mean_latency_ms": 1417.71,
+      "median_latency_ms": 398.37,
+      "input_tokens": 6043,
+      "output_tokens": 1238,
+      "api_errors": 0
+    },
+    {
+      "temperature": 0.3,
+      "attempts": 12,
+      "valid_count": 12,
+      "valid_rate": 1.0,
+      "intent_correct_count": 12,
+      "intent_accuracy_all_attempts": 1.0,
+      "mean_latency_ms": 6476.02,
+      "median_latency_ms": 6365.71,
+      "input_tokens": 6043,
+      "output_tokens": 1233,
+      "api_errors": 0
+    },
+    {
+      "temperature": 0.7,
+      "attempts": 12,
+      "valid_count": 11,
+      "valid_rate": 0.9167,
+      "intent_correct_count": 11,
+      "intent_accuracy_all_attempts": 0.9167,
+      "mean_latency_ms": 6206.74,
+      "median_latency_ms": 5547.42,
+      "input_tokens": 6043,
+      "output_tokens": 1253,
+      "api_errors": 0
+    }
+  ],
+  "limitations": [
+    "12-case exploratory subset, not statistically generalisable.",
+    "Intent exact match does not measure entity extraction, tool execution or end-to-end task success.",
+    "Sequential latency is affected by provider/network variability.",
+    "Keep separate from the 180-call primary Task 2 experiment."
+  ]
+}

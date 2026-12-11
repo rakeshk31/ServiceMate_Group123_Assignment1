@@ -1,0 +1,200 @@
+{
+  "evaluation_type": "Offline rule-based parser evaluation",
+  "api_used": false,
+  "dataset": "task5_test_cases.csv",
+  "total_cases": 30,
+  "baseline": {
+    "correct": 19,
+    "incorrect": 11,
+    "accuracy": 63.33
+  },
+  "improved_parser": {
+    "correct": 30,
+    "incorrect": 0,
+    "accuracy": 100.0
+  },
+  "improvement_percentage_points": 36.67,
+  "records": [
+    {
+      "case_id": "T01",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T02",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T03",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T04",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T05",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T06",
+      "expected": "check_availability",
+      "predicted": "check_availability",
+      "correct": true
+    },
+    {
+      "case_id": "T07",
+      "expected": "check_availability",
+      "predicted": "check_availability",
+      "correct": true
+    },
+    {
+      "case_id": "T08",
+      "expected": "reserve_book",
+      "predicted": "reserve_book",
+      "correct": true
+    },
+    {
+      "case_id": "T09",
+      "expected": "reserve_book",
+      "predicted": "reserve_book",
+      "correct": true
+    },
+    {
+      "case_id": "T10",
+      "expected": "reserve_book",
+      "predicted": "reserve_book",
+      "correct": true
+    },
+    {
+      "case_id": "T11",
+      "expected": "check_availability",
+      "predicted": "check_availability",
+      "correct": true
+    },
+    {
+      "case_id": "T12",
+      "expected": "reserve_book",
+      "predicted": "reserve_book",
+      "correct": true
+    },
+    {
+      "case_id": "T13",
+      "expected": "check_fines",
+      "predicted": "check_fines",
+      "correct": true
+    },
+    {
+      "case_id": "T14",
+      "expected": "check_fines",
+      "predicted": "check_fines",
+      "correct": true
+    },
+    {
+      "case_id": "T15",
+      "expected": "check_fines",
+      "predicted": "check_fines",
+      "correct": true
+    },
+    {
+      "case_id": "T16",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T17",
+      "expected": "reserve_book",
+      "predicted": "reserve_book",
+      "correct": true
+    },
+    {
+      "case_id": "T18",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T19",
+      "expected": "check_fines",
+      "predicted": "check_fines",
+      "correct": true
+    },
+    {
+      "case_id": "T20",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T21",
+      "expected": "out_of_scope",
+      "predicted": "out_of_scope",
+      "correct": true
+    },
+    {
+      "case_id": "T22",
+      "expected": "out_of_scope",
+      "predicted": "out_of_scope",
+      "correct": true
+    },
+    {
+      "case_id": "T23",
+      "expected": "out_of_scope",
+      "predicted": "out_of_scope",
+      "correct": true
+    },
+    {
+      "case_id": "T24",
+      "expected": "out_of_scope",
+      "predicted": "out_of_scope",
+      "correct": true
+    },
+    {
+      "case_id": "T25",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T26",
+      "expected": "reserve_book",
+      "predicted": "reserve_book",
+      "correct": true
+    },
+    {
+      "case_id": "T27",
+      "expected": "check_fines",
+      "predicted": "check_fines",
+      "correct": true
+    },
+    {
+      "case_id": "T28",
+      "expected": "check_availability",
+      "predicted": "check_availability",
+      "correct": true
+    },
+    {
+      "case_id": "T29",
+      "expected": "search_book",
+      "predicted": "search_book",
+      "correct": true
+    },
+    {
+      "case_id": "T30",
+      "expected": "reserve_book",
+      "predicted": "reserve_book",
+      "correct": true
+    }
+  ],
+  "limitation": "This is not a live GPT model comparison."
+}

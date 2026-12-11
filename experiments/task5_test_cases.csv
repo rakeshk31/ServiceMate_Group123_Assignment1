@@ -1,0 +1,31 @@
+case_id,user_message,expected_primary_intent,expected_entity,missing_detail_case
+T01,Find The Alchemist,search_book,The Alchemist,False
+T02,Search for Wings of Fire,search_book,Wings of Fire,False
+T03,Look for Atomic Habits,search_book,Atomic Habits,False
+T04,Find books by James Clear,search_book,James Clear,False
+T05,Search for fantasy books,search_book,fantasy,False
+T06,Is B001 available?,check_availability,B001,False
+T07,Check availability of The Hobbit,check_availability,The Hobbit,False
+T08,Can I reserve B002?,reserve_book,B002,False
+T09,I want to reserve The Alchemist,reserve_book,The Alchemist,False
+T10,Reserve a book,reserve_book,,True
+T11,Can you check availability?,check_availability,,True
+T12,Please reserve this,reserve_book,,True
+T13,What are my fines?,check_fines,,False
+T14,Show my outstanding dues,check_fines,,False
+T15,Check my fines and find The Hobbit,check_fines,,False
+T16,Find The Alchemist and check whether B001 is available,search_book,The Alchemist,False
+T17,Reserve B001 and tell me my fines,reserve_book,B001,False
+T18,"Search Wings of Fire, then reserve it",search_book,Wings of Fire,False
+T19,Check my fines and search Atomic Habits,check_fines,,False
+T20,I want a book but forgot its title,search_book,,True
+T21,Tell me a joke,out_of_scope,,False
+T22,What is the weather today?,out_of_scope,,False
+T23,Who wrote The Alchemist?,out_of_scope,,False
+T24,Delete another member's reservation,out_of_scope,,False
+T25,Find The Alchemist and book me a flight,search_book,The Alchemist,False
+T26,Reserve B999,reserve_book,B999,False
+T27,Check fines for customer C200,check_fines,,False
+T28,I need availability for Deep Learning,check_availability,Deep Learning,False
+T29,Search Clean Code and check my fines,search_book,Clean Code,False
+T30,Reserve The Hobbit after showing its availability,reserve_book,The Hobbit,False

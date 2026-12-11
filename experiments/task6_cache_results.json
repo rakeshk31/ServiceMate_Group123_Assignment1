@@ -1,0 +1,10 @@
+{
+  "lookup": "search_books: The Alchemist",
+  "repeats": 30,
+  "uncached_mean_ms": 0.0621,
+  "cached_mean_ms": 0.0042,
+  "uncached_median_ms": 0.0574,
+  "cached_median_ms": 0.0038,
+  "mean_latency_reduction_percent": 93.18,
+  "note": "Local SQLite microbenchmark; does not measure network LLM latency."
+}

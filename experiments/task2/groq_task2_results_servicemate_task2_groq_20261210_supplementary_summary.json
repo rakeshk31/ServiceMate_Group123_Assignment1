@@ -1,0 +1,79 @@
+{
+  "purpose": "Supplementary offline audit; no model/API calls made.",
+  "source_csv": "C:\\Users\\RAAPAN\\Sem3\\ConvAI\\Assignment1\\ServiceMate_Task7_Files_Group123_V16_corrected\\experiments\\task2\\groq_task2_results_servicemate_task2_groq_20261210.csv",
+  "gold_cases": "C:\\Users\\RAAPAN\\Sem3\\ConvAI\\Assignment1\\ServiceMate_Task7_Files_Group123_V16_corrected\\task2_llm_cases.json",
+  "rows_audited": 180,
+  "important_caveat": "Missing-field expectations are derived from the supplied gold slots and the current ServiceMate intent convention. They are supplementary derived labels, not original assignment gold labels. Unsupported-parts scoring checks presence only, not exact wording. Clarification consistency is structural, not a replacement for gold clarification accuracy.",
+  "conditions": [
+    {
+      "model": "openai/gpt-oss-20b",
+      "prompt_version": "v1",
+      "approach": "zero_shot",
+      "rows": 30,
+      "request_missing_fields_exact_pct": 100.0,
+      "clarification_consistency_pct": 81.48,
+      "unsupported_parts_presence_pct": 88.89,
+      "root_request_missing_fields_consistency_pct": 88.89,
+      "rows_with_notes": 15
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "prompt_version": "v2",
+      "approach": "few_shot",
+      "rows": 30,
+      "request_missing_fields_exact_pct": 92.31,
+      "clarification_consistency_pct": 96.3,
+      "unsupported_parts_presence_pct": 100.0,
+      "root_request_missing_fields_consistency_pct": 81.48,
+      "rows_with_notes": 10
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "prompt_version": "v2",
+      "approach": "zero_shot",
+      "rows": 30,
+      "request_missing_fields_exact_pct": 89.29,
+      "clarification_consistency_pct": 96.43,
+      "unsupported_parts_presence_pct": 96.43,
+      "root_request_missing_fields_consistency_pct": 85.71,
+      "rows_with_notes": 10
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "prompt_version": "v1",
+      "approach": "zero_shot",
+      "rows": 30,
+      "request_missing_fields_exact_pct": 90.0,
+      "clarification_consistency_pct": 100.0,
+      "unsupported_parts_presence_pct": 100.0,
+      "root_request_missing_fields_consistency_pct": 96.67,
+      "rows_with_notes": 4
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "prompt_version": "v2",
+      "approach": "few_shot",
+      "rows": 30,
+      "request_missing_fields_exact_pct": 100.0,
+      "clarification_consistency_pct": 100.0,
+      "unsupported_parts_presence_pct": 100.0,
+      "root_request_missing_fields_consistency_pct": 100.0,
+      "rows_with_notes": 0
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "prompt_version": "v2",
+      "approach": "zero_shot",
+      "rows": 30,
+      "request_missing_fields_exact_pct": 100.0,
+      "clarification_consistency_pct": 100.0,
+      "unsupported_parts_presence_pct": 100.0,
+      "root_request_missing_fields_consistency_pct": 100.0,
+      "rows_with_notes": 0
+    }
+  ],
+  "outputs": {
+    "audit_csv": "groq_task2_results_servicemate_task2_groq_20261210_supplementary_audit.csv",
+    "summary_json": "groq_task2_results_servicemate_task2_groq_20261210_supplementary_summary.json"
+  }
+}

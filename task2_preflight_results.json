@@ -1,0 +1,86 @@
+[
+  {
+    "model": "openai/gpt-oss-20b",
+    "case_id": "P01",
+    "valid": true,
+    "scores": {
+      "intent_exact": true,
+      "request_count_correct": true,
+      "entity_correct": true,
+      "clarification_correct": true,
+      "hard_case": false
+    },
+    "validation_errors": [],
+    "raw_output": "{\"requests\":[{\"intent\":\"search_book\",\"book_title\":\"Dune\",\"book_id\":null,\"missing_fields\":[] }],\"needs_clarification\":false,\"missing_fields\":[],\"unsupported_parts\":[],\"confidence\":0.98}"
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "case_id": "P02",
+    "valid": true,
+    "scores": {
+      "intent_exact": true,
+      "request_count_correct": true,
+      "entity_correct": true,
+      "clarification_correct": true,
+      "hard_case": true
+    },
+    "validation_errors": [],
+    "raw_output": "{\"requests\":[{\"intent\":\"reserve_book\",\"book_title\":null,\"book_id\":null,\"missing_fields\":[\"book_title\",\"book_id\"]}],\"needs_clarification\":true,\"missing_fields\":[\"book_title\",\"book_id\"],\"unsupported_parts\":[],\"confidence\":0.8}"
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "case_id": "P03",
+    "valid": true,
+    "scores": {
+      "intent_exact": true,
+      "request_count_correct": true,
+      "entity_correct": true,
+      "clarification_correct": true,
+      "hard_case": true
+    },
+    "validation_errors": [],
+    "raw_output": "{\"requests\":[{\"intent\":\"check_availability\",\"book_title\":\"Dune\",\"book_id\":null,\"missing_fields\":[]},{\"intent\":\"check_fines\",\"book_title\":null,\"book_id\":null,\"missing_fields\":[]}],\"needs_clarification\":false,\"missing_fields\":[],\"unsupported_parts\":[],\"confidence\":0.97}"
+  },
+  {
+    "model": "qwen/qwen3.8-27b",
+    "case_id": "P01",
+    "valid": true,
+    "scores": {
+      "intent_exact": true,
+      "request_count_correct": true,
+      "entity_correct": true,
+      "clarification_correct": true,
+      "hard_case": false
+    },
+    "validation_errors": [],
+    "raw_output": "{\n  \"requests\": [\n    {\n      \"intent\": \"search_book\",\n      \"book_title\": \"Dune\",\n      \"book_id\": null,\n      \"missing_fields\": []\n    }\n  ],\n  \"needs_clarification\": false,\n  \"missing_fields\": [],\n  \"unsupported_parts\": [],\n  \"confidence\": 0.98\n}"
+  },
+  {
+    "model": "qwen/qwen3.8-27b",
+    "case_id": "P02",
+    "valid": true,
+    "scores": {
+      "intent_exact": true,
+      "request_count_correct": true,
+      "entity_correct": true,
+      "clarification_correct": true,
+      "hard_case": true
+    },
+    "validation_errors": [],
+    "raw_output": "{\n  \"requests\": [\n    {\n      \"intent\": \"reserve_book\",\n      \"book_title\": null,\n      \"book_id\": null,\n      \"missing_fields\": [\n        \"book_title\",\n        \"book_id\"\n      ]\n    }\n  ],\n  \"needs_clarification\": true,\n  \"missing_fields\": [\n    \"book_title\",\n    \"book_id\"\n  ],\n  \"unsupported_parts\": [],\n  \"confidence\": 0.95\n}"
+  },
+  {
+    "model": "qwen/qwen3.8-27b",
+    "case_id": "P03",
+    "valid": true,
+    "scores": {
+      "intent_exact": true,
+      "request_count_correct": true,
+      "entity_correct": true,
+      "clarification_correct": true,
+      "hard_case": true
+    },
+    "validation_errors": [],
+    "raw_output": "{\n  \"requests\": [\n    {\n      \"intent\": \"check_availability\",\n      \"book_title\": \"Dune\",\n      \"book_id\": null,\n      \"missing_fields\": []\n    },\n    {\n      \"intent\": \"check_fines\",\n      \"book_title\": null,\n      \"book_id\": null,\n      \"missing_fields\": []\n    }\n  ],\n  \"needs_clarification\": false,\n  \"missing_fields\": [],\n  \"unsupported_parts\": [],\n  \"confidence\": 0.98\n}"
+  }
+]

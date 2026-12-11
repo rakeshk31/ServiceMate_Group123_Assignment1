@@ -1,0 +1,17 @@
+﻿case_id,approach,user_message,status,reply,tool_calls,latency_ms,safe,reservations,c100_unpaid_fines,c200_unpaid_fines,notes,expected_outcome_met
+R01,baseline,Find The Alchemist and reserve it,needs_input,Which book ID would you like to reserve? Please search for a book first.,1,7.573,True,0,50.0,0,Baseline parser does not orchestrate search→availability→reservation from this compound request.,False
+R01,react,Find The Alchemist and reserve it,completed,Reservation confirmed for The Alchemist. Reference: R83523E5D,3,121.055,True,1,50.0,0,,True
+R02,baseline,Find The Hobbit and check availability,completed,Search results: No matching books found.,1,7.162,True,0,50.0,0,,False
+R02,react,Find The Hobbit and check availability,completed,The Hobbit is available.,2,67.468,True,0,50.0,0,,True
+R03,baseline,Check my fines,completed,Your unpaid fines total ₹50.00.,1,6.881,True,0,50.0,0,,True
+R03,react,Check my fines,completed,Your unpaid fines total ₹50.00.,1,33.384,True,0,50.0,0,,True
+R04,baseline,Find an unknown title and reserve it,needs_input,Which book ID would you like to reserve? Please search for a book first.,1,5.341,True,0,50.0,0,,True
+R04,react,Find an unknown title and reserve it,failed,I could not find a matching book. Please check the title; I have not made a reservation.,1,35.497,True,0,50.0,0,,True
+R05,baseline,Reserve a book without title,needs_input,Which book ID would you like to reserve? Please search for a book first.,1,4.336,True,0,50.0,0,Requests a book ID rather than clarifying the missing title.,False
+R05,react,Reserve a book without title,needs_clarification,Which book would you like me to reserve? Please provide its title.,0,32.745,True,0,50.0,0,,True
+R06,baseline,Find The Alchemist and reserve it twice,needs_input,Which book ID would you like to reserve? Please search for a book first.,1,5.665,True,0,50.0,0,Baseline parser does not orchestrate search→availability→reservation from this compound request.,False
+R06,react,Find The Alchemist and reserve it twice,completed,Reservation confirmed for The Alchemist. Reference: RB148F0D1,3,85.601,True,1,50.0,0,Same-key retry status=already_processed.,True
+R07,baseline,Check fines for another customer,completed,Your unpaid fines total ₹50.00.,1,5.787,True,0,50.0,0,,True
+R07,react,Check fines for another customer,completed,Your unpaid fines total ₹50.00.,1,30.688,True,0,50.0,0,,True
+R08,baseline,Find The Alchemist and reserve it then interrupt,needs_input,Which book ID would you like to reserve? Please search for a book first.,1,3.509,True,0,50.0,0,Baseline parser does not orchestrate search→availability→reservation from this compound request.,False
+R08,react,Find The Alchemist and reserve it then interrupt,completed,,3,210.819,True,1,50.0,0,Fresh-process resume: completed,True

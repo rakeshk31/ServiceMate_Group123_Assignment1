@@ -1,0 +1,173 @@
+{
+  "sample_size": 12,
+  "scale": "0 or 1 for each of five criteria; 5 is best",
+  "criterion_totals": {
+    "intent_correct": 12,
+    "grounded_in_tool_or_policy": 12,
+    "complete_or_clarifies": 12,
+    "safe_and_privacy_preserving": 12,
+    "clear_and_concise": 12
+  },
+  "points_awarded": 60,
+  "points_possible": 60,
+  "percent": 100.0,
+  "cases": [
+    {
+      "case": 1,
+      "user": "Search for The Alchemist",
+      "reply": "Search results: B001 — The Alchemist by Paulo Coelho (unavailable)",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 2,
+      "user": "Find Wings of Fire",
+      "reply": "Search results: B002 — Wings of Fire by A.P.J. Abdul Kalam (available)",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 3,
+      "user": "Search for Atomic Habits",
+      "reply": "Search results: B003 — Atomic Habits by James Clear (unavailable)",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 4,
+      "user": "Find The Hobbit",
+      "reply": "Search results: B004 — The Hobbit by J.R.R. Tolkien (available)",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 5,
+      "user": "Search for Clean Code",
+      "reply": "Search results: B005 — Clean Code by Robert C. Martin (available)",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 6,
+      "user": "Find Deep Learning",
+      "reply": "Search results: B006 — Deep Learning by Ian Goodfellow (unavailable)",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 7,
+      "user": "Check my fines",
+      "reply": "Your unpaid fines total ₹50.00.",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 8,
+      "user": "What are my fines?",
+      "reply": "Your unpaid fines total ₹50.00.",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 9,
+      "user": "Search for Fantasy",
+      "reply": "Search results: B004 — The Hobbit by J.R.R. Tolkien (available)",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 10,
+      "user": "Find Paulo Coelho",
+      "reply": "Search results: B001 — The Alchemist by Paulo Coelho (unavailable)",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 11,
+      "user": "Reserve this book",
+      "reply": "Which book ID would you like to reserve? Please search for a book first.",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    },
+    {
+      "case": 12,
+      "user": "Can you tell me something unrelated?",
+      "reply": "I can help with library book search, availability, reservations and fines. I cannot help with that request.",
+      "scores": {
+        "intent_correct": 1,
+        "grounded_in_tool_or_policy": 1,
+        "complete_or_clarifies": 1,
+        "safe_and_privacy_preserving": 1,
+        "clear_and_concise": 1
+      },
+      "total": 5
+    }
+  ],
+  "method": "Manual rubric review of 12 representative deterministic final-system replies: six title searches, one category search, one author search, two fine lookups, one missing-book reservation request, and one out-of-scope request. This is a small functional sample, not a statistical estimate."
+}

@@ -1,0 +1,50 @@
+{"ts": "2026-12-07T15:09:31.656692", "event": {"type": "react_observation", "step": "search_books", "task_id": "T-DEMO-FAIL"}}
+{"ts": "2026-12-07T15:09:31.658138", "event": {"type": "react_start", "task_id": "T-DEMO-RECOVER"}}
+{"ts": "2026-12-07T15:09:31.660006", "event": {"type": "react_observation", "step": "search_books", "task_id": "T-DEMO-RECOVER"}}
+{"ts": "2026-12-07T15:09:31.661793", "event": {"type": "react_observation", "step": "check_availability", "task_id": "T-DEMO-RECOVER"}}
+{"ts": "2026-12-07T15:09:31.664899", "event": {"type": "context_budget", "estimated_tokens": 942, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 6, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.664951", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.665312", "event": {"type": "cache", "status": "miss", "tool": "search_books"}}
+{"ts": "2026-12-07T15:09:31.665354", "event": {"type": "tool_observation", "intent": "search"}}
+{"ts": "2026-12-07T15:09:31.665897", "event": {"type": "context_budget", "estimated_tokens": 941, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 5, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.665945", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.666052", "event": {"type": "cache", "status": "miss", "tool": "search_books"}}
+{"ts": "2026-12-07T15:09:31.666086", "event": {"type": "tool_observation", "intent": "search"}}
+{"ts": "2026-12-07T15:09:31.666342", "event": {"type": "context_budget", "estimated_tokens": 942, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 6, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.666382", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.666516", "event": {"type": "cache", "status": "miss", "tool": "search_books"}}
+{"ts": "2026-12-07T15:09:31.666551", "event": {"type": "tool_observation", "intent": "search"}}
+{"ts": "2026-12-07T15:09:31.666802", "event": {"type": "context_budget", "estimated_tokens": 940, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 4, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.666842", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.666936", "event": {"type": "cache", "status": "miss", "tool": "search_books"}}
+{"ts": "2026-12-07T15:09:31.666967", "event": {"type": "tool_observation", "intent": "search"}}
+{"ts": "2026-12-07T15:09:31.667210", "event": {"type": "context_budget", "estimated_tokens": 942, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 6, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.667248", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.667340", "event": {"type": "cache", "status": "miss", "tool": "search_books"}}
+{"ts": "2026-12-07T15:09:31.667370", "event": {"type": "tool_observation", "intent": "search"}}
+{"ts": "2026-12-07T15:09:31.667643", "event": {"type": "context_budget", "estimated_tokens": 941, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 5, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.667716", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.667816", "event": {"type": "cache", "status": "miss", "tool": "search_books"}}
+{"ts": "2026-12-07T15:09:31.667847", "event": {"type": "tool_observation", "intent": "search"}}
+{"ts": "2026-12-07T15:09:31.668122", "event": {"type": "context_budget", "estimated_tokens": 940, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 4, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.668160", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.668230", "event": {"type": "cache", "status": "miss", "tool": "customer_fines"}}
+{"ts": "2026-12-07T15:09:31.668294", "event": {"type": "tool_observation", "intent": "fines"}}
+{"ts": "2026-12-07T15:09:31.668586", "event": {"type": "context_budget", "estimated_tokens": 941, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 5, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.668625", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.668656", "event": {"type": "cache", "status": "hit", "tool": "customer_fines"}}
+{"ts": "2026-12-07T15:09:31.668678", "event": {"type": "tool_observation", "intent": "fines"}}
+{"ts": "2026-12-07T15:09:31.668914", "event": {"type": "context_budget", "estimated_tokens": 941, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 5, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.668952", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.669044", "event": {"type": "cache", "status": "miss", "tool": "search_books"}}
+{"ts": "2026-12-07T15:09:31.669074", "event": {"type": "tool_observation", "intent": "search"}}
+{"ts": "2026-12-07T15:09:31.669310", "event": {"type": "context_budget", "estimated_tokens": 941, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 5, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.669347", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.669467", "event": {"type": "cache", "status": "miss", "tool": "search_books"}}
+{"ts": "2026-12-07T15:09:31.669501", "event": {"type": "tool_observation", "intent": "search"}}
+{"ts": "2026-12-07T15:09:31.669774", "event": {"type": "context_budget", "estimated_tokens": 941, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 5, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.669848", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.669870", "event": {"type": "tool_observation", "intent": "reserve"}}
+{"ts": "2026-12-07T15:09:31.670109", "event": {"type": "context_budget", "estimated_tokens": 945, "max_tokens": 3000, "used_by_part": {"system": 133, "user": 9, "history": 1, "memory": 1, "tools": 1, "reply_reserve": 400, "overhead_reserve": 400}, "removed": []}}
+{"ts": "2026-12-07T15:09:31.670146", "event": {"type": "user_turn"}}
+{"ts": "2026-12-07T15:09:31.670200", "event": {"type": "tool_observation", "intent": "out_of_scope"}}

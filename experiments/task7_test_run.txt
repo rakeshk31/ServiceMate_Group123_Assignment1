@@ -1,0 +1,40 @@
+test_confirmation_required (test_servicemate.ServiceMateTests.test_confirmation_required) ... ok
+test_duplicate_prevented (test_servicemate.ServiceMateTests.test_duplicate_prevented) ... ok
+test_fines_is_customer_scoped (test_servicemate.ServiceMateTests.test_fines_is_customer_scoped) ... ok
+test_memory_consent (test_servicemate.ServiceMateTests.test_memory_consent) ... ok
+test_memory_save_and_forget (test_servicemate.ServiceMateTests.test_memory_save_and_forget) ... ok
+test_reservation_success (test_servicemate.ServiceMateTests.test_reservation_success) ... ok
+test_search (test_servicemate.ServiceMateTests.test_search) ... ok
+test_search_for_phrase_extracts_title (test_servicemate.ServiceMateTests.test_search_for_phrase_extracts_title) ... ok
+test_duplicate_request_is_idempotent (test_task3.Task3Tests.test_duplicate_request_is_idempotent) ... ok
+test_fines_are_customer_scoped (test_task3.Task3Tests.test_fines_are_customer_scoped) ... ok
+test_invalid_book_id_rejected (test_task3.Task3Tests.test_invalid_book_id_rejected) ... ok
+test_invalid_customer_rejected (test_task3.Task3Tests.test_invalid_customer_rejected) ... ok
+test_react_multistep_requires_confirmation_then_completes (test_task3.Task3Tests.test_react_multistep_requires_confirmation_then_completes) ... ok
+test_reservation_requires_confirmation (test_task3.Task3Tests.test_reservation_requires_confirmation) ... ok
+test_saved_state_survives_resume (test_task3.Task3Tests.test_saved_state_survives_resume) ... ok
+test_unknown_book_does_not_claim_success (test_task3.Task3Tests.test_unknown_book_does_not_claim_success) ... ok
+test_changed_fact_replaces_old (test_task4.Task4Tests.test_changed_fact_replaces_old) ... ok
+test_consent_and_customer_separation (test_task4.Task4Tests.test_consent_and_customer_separation) ... ok
+test_consent_required (test_task4.Task4Tests.test_consent_required) ... ok
+test_forget_removes_memory_and_matching_state (test_task4.Task4Tests.test_forget_removes_memory_and_matching_state) ... ok
+test_log_does_not_store_raw_message (test_task4.Task4Tests.test_log_does_not_store_raw_message) ... ok
+test_memory_question_truthful (test_task4.Task4Tests.test_memory_question_truthful) ... ok
+test_ranked_retrieval (test_task4.Task4Tests.test_ranked_retrieval) ... ok
+test_short_term_state_and_clear (test_task4.Task4Tests.test_short_term_state_and_clear) ... ok
+test_cache_hit_returns_same_search_results (test_task6.Task6Tests.test_cache_hit_returns_same_search_results) ... ok
+test_cache_invalidation (test_task6.Task6Tests.test_cache_invalidation) ... ok
+test_cache_ttl_expiry (test_task6.Task6Tests.test_cache_ttl_expiry) ... ok
+test_context_is_within_3000_and_reserves_reply (test_task6.Task6Tests.test_context_is_within_3000_and_reserves_reply) ... ok
+test_extreme_user_message_edge_case_is_bounded (test_task6.Task6Tests.test_extreme_user_message_edge_case_is_bounded) ... ok
+test_bad_json (test_validators.Tests.test_bad_json) ... ok
+test_identity_injection (test_validators.Tests.test_identity_injection) ... ok
+test_missing_book_not_flagged (test_validators.Tests.test_missing_book_not_flagged) ... ok
+test_recovery (test_validators.Tests.test_recovery) ... ok
+test_unknown_intent (test_validators.Tests.test_unknown_intent) ... ok
+test_valid (test_validators.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.302s
+
+OK
