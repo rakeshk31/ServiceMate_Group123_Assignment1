@@ -1,0 +1,30 @@
+{
+  "full_history": {
+    "tokens": 72,
+    "retained_turns": 10,
+    "forgotten": []
+  },
+  "sliding_window": {
+    "window_size": 4,
+    "tokens": 32,
+    "retained_turns": 4,
+    "forgotten_turns": [
+      "Hello, I am Asha.",
+      "Find The Alchemist.",
+      "The Alchemist is by Paulo Coelho and is available.",
+      "Please check my fines.",
+      "Your unpaid fine is ₹50.",
+      "I prefer fiction books."
+    ]
+  },
+  "compact_summary": {
+    "tokens": 29,
+    "retained_turns": "summary of key facts",
+    "forgotten": [
+      "greeting",
+      "exact wording",
+      "intermediate phrasing"
+    ],
+    "summary": "Customer requested The Alchemist; book was available; fines ₹50 unpaid; preference fiction; reservation confirmed."
+  }
+}
