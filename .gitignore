@@ -1,0 +1,69 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# SQLite and local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime logs and local data
+*.log
+data/run_log.jsonl
+data/*.jsonl
+
+# Temporary and archive files
+*.tmp
+*.bak
+*.zip
+*.old
+
+# Historical backup files
+*_backup*.py
+*_backup*.db
+*_backup*.txt
+*_backup*.json
+
+# Local inspection output
+experiments_inventory.txt
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+# Local diagnostic utilities
+inspect_databases.py
+
+# Historical experiment scripts
+experiments/token_budget_compare_before_fix.py
